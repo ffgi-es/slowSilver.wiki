@@ -1,3 +1,9 @@
+| Contents |
+|----------|
+| [Anatomy of a Function](#Anatomy-of-a-Function) |
+| [Using a Function](#Using-a-Function) |
+
+
 The first function in a file is considered the main function that will be the entry point for the program when run.
 Any further functions defined can be called from the entry function.
 
@@ -55,3 +61,16 @@ INT fib: 0 => 0;
 1) `fib: INT X =>...` - final clause using a variable if none of the specific parameter matches are successful
 
 Parameter matching will be attempted from top to bottom, skipping lower clauses if a match is found.
+
+## Using a Function
+
+Once a function has been defined it can used like any other function by using `:` prefix
+to indicate that it is a function call along with its parameters in the appropriate order
+within an expression.
+
+This can be seen in the `fib` example above where it calls itself recursively. This function could then be used in
+an entry method like so
+```
+INT main => :fib 10.
+```
+This will return the 10th Fibonacci number (assuming fib is defined further down in the code file)
