@@ -13,3 +13,6 @@ currently no form of dynamic input or command line output etc. So pretty limited
 
 What you can do is define functions to manipulate some integers and "booleans". The tests contain an example
 of a Fibonacci number generator function, even if the term requested is hardcoded.
+
+## Current Roadmap
+There's a trello board of current work [here](https://trello.com/b/lhLWPGuJ)
