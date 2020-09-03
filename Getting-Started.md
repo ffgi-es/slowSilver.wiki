@@ -14,7 +14,9 @@ Start by creating a slowSilver code file.
 
 > example.sag
 ```
-INT main => 3 :+ 2.
+main => INT
+===========
+main => 3 :+ 2.
 ```
 
 With above code file saved you should be able to run the compiler like so while in
