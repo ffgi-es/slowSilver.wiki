@@ -62,7 +62,12 @@ average: First, Second =>
 
 ### Parameter Matching Functions
 
-Add some conditional logic based on inputs
+Add some conditional logic based on parameters. It can either be match specifically by
+the value or by a condition in terms of the variables.
+
+#### Value Matching
+
+These matches only trigger on exact values specified in the parameter list.
 
 ```
 fib: INT => INT
@@ -80,6 +85,28 @@ fib: X =>
 1) `;` - separates different clauses (clauses have different returns based on parameter values)
 1) `fib: 1 => 1` - if the parameter is 1, return 1
 1) `fib: X =>...` - final clause using a variable if none of the specific parameter matches are successful
+
+#### Condition Matching
+
+A condition that returns either true or false based on the parameters can be used to
+
+```
+round: INT => INT
+-----------------
+round: X ? (X :% 10) :< 5 =>
+    X :- (X :% 10);
+round: X =>
+    (X :+ 10) :- (X :% 10).
+```
+1) `round: INT => INT` - function declaration with types
+1) `---` - function line (standard)
+1) `X ? (X :% 10) :< 5` - parameters with a logical condition
+    1) `?` - condition symbol (comes after all parameters)
+    1) `(X :% 10) :< 5` - condition (clause will trigger if the remainder is less than 5)
+1) `X :- (X :% 10);` - the return if the condition is fulfilled
+1) `round: X => ...` - the default clause if conditions aren't matched
+
+#### Clause Order
 
 Parameter matching will be attempted from top to bottom, skipping lower clauses if a match is found.
 
