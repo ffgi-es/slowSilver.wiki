@@ -1,12 +1,8 @@
 slowSilver is a compiled language written in Ruby and Nasm for a linux environment.
 
-## Prerequisites
-* a Linux OS (this has been written on [ArchLinux](https://www.archlinux.org/))
-* [Ruby](https://www.ruby-lang.org/)
-* [Nasm](https://www.nasm.us/)
-
-As long as you have these installed it should be a simple matter of running the compiler
-as shown below (assuming you've cloned the repo).
+## Setup
+Follow the instructions in the [README.md](https://github.com/ffgi-es/slowSilver/blob/master/README.md)
+to setup the compiler and its prerequisites.
 
 ## Running slowSilver
 
