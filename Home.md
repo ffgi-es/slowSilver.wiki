@@ -8,8 +8,9 @@ be used so... if something doesn't work, it doesn't work; maybe I'll fix it, may
 To run a simple program checkout try running the simple instructions [[here|Getting-Started]]
 
 ## Current limitations
-At the moment slowSilver can only return a single integer value via the exit code. There is
-currently no form of dynamic input or command line output etc. So pretty limited on the whole.
+At the moment slowSilver can only return a single integer value via the exit code
+and output simple strings.
+There is currently no form of dynamic input, etc.
 
 What you can do is define functions to manipulate some integers and "booleans". The tests contain an example
 of a Fibonacci number generator function, even if the term requested is hardcoded.
