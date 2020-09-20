@@ -1,7 +1,7 @@
 slowSilver is a compiled language written in Ruby and Nasm for a linux environment.
 
 ## Setup
-Follow the instructions in the [README.md](https://github.com/ffgi-es/slowSilver/blob/master/README.md)
+Follow the instructions in the [README](https://github.com/ffgi-es/slowSilver/blob/master/README.md)
 to setup the compiler and its prerequisites.
 
 ## Running slowSilver
