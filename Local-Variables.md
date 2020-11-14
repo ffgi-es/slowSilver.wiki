@@ -53,10 +53,17 @@ do_something: X, Y, Z =>
     That <= (Z :* This),
     That :% This.
 ```
-Variables can also be used in definitions of later variables.
-Variables are evaluated in the order they are defined.
+`This` is defined using some of the parameters from the clause.
+`That` can then be defined using a combinations of function 
+parameters and the variable `This` which was defined before it.
+Both variables are then used to calculate the final returned
+result.
+
+A variable must be declared before another variable that makes
+reference to it.
 
 ## Variable Typing
 
 The type of a variable is inferred from the expression that
-defines it.
+defines it. Depending on how function overloading is resolved
+in the future, this may change.
