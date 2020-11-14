@@ -13,3 +13,7 @@ main => :print ('Hello,' :concat ' World!').
 ```
 This will output
 > Hello, World!
+
+`:print` always prints to the standard output, there is no way to direct it
+elsewhere at the moment. It also returns an integer (0) at the moment just to
+make return values simpler for the entry function. This may change in the future.
