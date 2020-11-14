@@ -1,5 +1,5 @@
 slowSilver supports printing and concatenating strings.
-Escaped characters haven't been tested and most likely won't work.
+Escaped characters haven't been tested and won't work.
 
 String are declared using single quotes (`'`). There are currently
 two built in functions that accept strings:
