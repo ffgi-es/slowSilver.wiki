@@ -39,7 +39,7 @@ adds 5 to it; so this program simply returns 8.
 
 ### Using parameters
 
-Parameters from that are defined in the clause can be used in the definition
+Parameters that are defined in the clause can be used in the definition
 of the variable value. They would be a little useless otherwise. Eg.
 ```
 main => INT
